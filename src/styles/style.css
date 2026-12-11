@@ -1,1 +1,95 @@
 @import url(./global.css);
+
+html{
+    overflow: clip;
+}
+
+/* ----- HEADER ------ */
+
+.header-site{
+    position: absolute;
+    top: clamp(2rem, 4.6vm, 5rem);
+    left: var(--gutter);
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: calc(100vw - var(--gutter)*2);
+}
+
+.header-logo{
+    display: flex;
+    align-items: center;
+    width: clamp(9rem, 11vw, 12rem);
+    margin-left: clamp(1.5rem, 2.4vw, 2.5rem);
+    transform: translateY(-0.35vw);
+}
+.header-logo img{
+    display: block;
+    width: 100%;
+    height: auto;
+}
+.header-navigation{
+    position: absolute;
+    top: 50%;
+    left: calc(50% + 0.75rem);
+    display: flex;
+    justify-content: center;
+    width: auto;
+    transform: translate(-50%,-50%);
+}
+
+.items-navigation{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(4rem, 7.8vw, 8.5rem);
+    width: auto;
+}
+
+.items-navigation a{
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    padding-block: 0;
+    color: var(--color-foreground);
+    font-family: var(--font-body);
+    font-size: var(--font-size-label);
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    line-height: 1;
+    white-space: nowrap;
+    transition: color 0.2s ease;       
+}
+
+.items-navigationa a:hover, .items-navigation a[aria-current="page"]{
+    color: var(--color-brand-action);
+}
+
+.items-navigationa a[aria-current="page"]::after{
+    position: absolute;
+    bottom: 0.55rem;
+    left: 50%;
+    width: clamp(4rem,5.1vw,5.5rem);
+    height: 2px;
+    background-color: var(--color-brand);
+    content: "";
+    transform: translateY(-50%);
+}
+
+.btnHeader{
+    padding: 0.875rem clamp(1.5rem,2.45vw,2.75rem);
+    border-radius: clamp(8px, 0.58vw, 10px);
+    background-color: var(--color-brand-action);
+    font-family: var(--font-body);
+    font-size: var(--font-size-label);
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    line-height: 1;
+    white-space: nowrap;
+    transition: background-color 0.2s ease;
+}
+
+.btnHeader:hover{
+    background-color: var(--color-foreground);
+}
