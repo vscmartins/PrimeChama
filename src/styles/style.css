@@ -1,9 +1,5 @@
 @import url(./global.css);
 
-html{
-    overflow: clip;
-}
-
 /* ----- HEADER ------ */
 
 .header-site{
@@ -152,4 +148,137 @@ html{
     font-family: var(--font-body);
     font-size: var(--font-size-body-large);
     line-height: 1.65;
+}
+
+/* -------- ABOUT --------- */
+
+.section-about{
+    display: flex;
+    justify-content: center;
+    padding: clamp(2rem, 3.25vw, 3.5rem) var(--gutter) clamp(3rem, 4.2vw, 4.5rem);
+    background-color: var(--color-gray);
+    background-image: linear-gradient(90deg, color-mix(in srgb, var(--color-black) 90%, transparent) 0%, color-mix(in srgb, var(--color-black) 40%, transparent) 50%, transparent 100%);
+    clip-path: polygon(0 0, 22.4% 0, 50% var(--notch-depth), 77.9% 0, 100% 0, 100% 100%, 0 100%);
+}
+
+.container-about{
+    display: grid;
+    grid-template-columns: minmax(0, 1.47fr) minmax(0, 1fr);
+    align-items: start;
+    gap: clamp(3rem, 6vw, 6.5rem);
+    width: min(100%, var(--container-max));
+}
+
+.container-about-images{
+    position: relative;
+    justify-self: center;
+    width: clamp(28rem, 33.8vw, 36.5rem);
+    height: clamp(36rem, 44vw, 47.5rem);
+}
+
+.about-image-back{
+    position: absolute;
+    top: 4.7%;
+    left: 0;
+    width: 64.4%;
+    height: 87.9%;
+    border-top: 2px solid var(--color-brand);    
+    border-left: 2px solid var(--color-brand);
+    border-bottom: 2px solid var(--color-brand);
+    border-radius: 0 0 0 clamp(2rem, 2.6vw, 2.75rem);
+    object-fit: cover;
+}
+
+.about-image-front{
+    position: absolute;
+    top: 0;
+    right: 0;
+    z-index: 1;
+    width: 64.4%;
+    height: 100%;
+    border-top: 2px solid var(--color-brand-action);
+    border-bottom: 2px solid var(--color-brand-action);
+    border-radius: clamp(1rem, 1.45vw, 1.5rem);
+    box-shadow: 0 0 0 3px var(--color-gray);
+    object-fit: cover;
+}
+
+.about-copy{
+    display: flex;
+    flex-direction: column;
+    justify-self: start;
+    width: min(100%, 35rem);
+    margin-top: clamp(4.5rem, 5.8vw, 6.25rem);    
+}
+
+.about-intro{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+    margin-bottom: clamp(2rem, 2.55vw, 2.75rem);
+}
+
+.about-icon{
+    display: grid;
+    width: clamp(3.5rem, 3.5vw, 3.75rem);
+    height: clamp(3.5rem, 3.5vw, 3.75rem);
+    place-items: center;
+    border-radius: var(--radius);
+    background-color: var(--color-surface);
+}
+
+.about-icon img{
+    display: block;
+    width: 1.125rem;
+    height: 1.5rem;
+}
+
+.about-label{
+    color: var(--color-brand);
+    font-family: var(--font-body);
+    font-size: var(--font-size-label);
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    line-height: 1;
+}
+
+.about-copy h2{
+    max-width: clamp(26rem, 30.5vw, 33rem);
+    margin-bottom: clamp(3rem, 4.5vw, 5rem);
+    color: var(--color-foreground);
+    font-family: var(--font-title);
+    font-size: var(--font-size-h2);
+    font-weight: 700;
+    line-height: 1.38;
+}
+
+.about-description{
+    margin-bottom: clamp(1.5rem, 1.5vw, 1.75rem);
+    max-width: 33rem;
+    color: var(--color-foreground);
+    font-family: var(--font-body);
+    font-size: var(--font-size-body);
+    line-height: 1.5;
+}
+
+.btnPrimary{
+    align-self: flex-start;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.25rem clamp(2rem, 3.1vw, 3.5rem);
+    border-radius: var(--radius);
+    background-color: var(--color-brand-action);
+    color: var(--color-gray);
+    font-family: var(--font-body);
+    font-size: var(--font-size-label);
+    font-weight: 500;
+    letter-spacing: 1.4;
+    white-space: nowrap;
+    transition: background-color 0.2s ease;
+}
+
+.btnPrimary:hover{
+    background-color: var(--color-brand);
 }
