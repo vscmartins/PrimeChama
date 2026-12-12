@@ -282,3 +282,136 @@
 .btnPrimary:hover{
     background-color: var(--color-brand);
 }
+
+/* ------ MOSAIC ---------- */
+
+.section-mosaic{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: clamp(0.5rem, 0.5vw, 0.625rem);
+    margin-top: calc(var(--notch-depth) * -1);
+    padding: calc(var(--notch-depth) + 2rem) var(--gutter) calc(var(--notch-depth) + clamp(2.5rem, 3vw, 3.25rem));
+    background-color: var(--color-foreground);
+    clip-path: polygon(0 var(--notch-depth), 22.4% var(--notch-depth), 50% 0, 77.9% var(--notch-depth), 100% var(--notch-depth), 100% calc(100% - var(--notch-depth)), 77.9% calc(100% - var(--notch-depth)), 50% 100%, 22.4% calc(100% - var(--notch-depth)), 0 calc(100% - var(--notch-depth)));
+}
+
+.mosaic-clips{
+    position: absolute;
+    width: 0;
+    height: 0;
+    overflow: hidden;
+}
+
+.mosaic-heading{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+    text-align: center;
+}
+
+.mosaic-heading h2{
+    color: var(--color-surface);
+    font-family: var(--font-title);
+    font-size: var(--font-size-h2);
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+.mosaic-heading p{
+    color: var(--color-text-light);
+    font-family: var(--font-body);
+    font-size: var(--font-size-body);
+    line-height: 1.5;
+}
+
+/* ---------------- */
+
+.container-mosaic{
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) minmax(0, 1.24fr) repeat(2, minmax(0, 1fr));
+    grid-template-rows: repeat(6, minmax(0, 1fr));
+    gap: clamp(0.75rem, 1.6vw, 1.25rem);
+    width: min(100%, var(--container-max));
+    aspect-ratio: 1607 / 690;
+}
+
+.mosaic-food{
+    min-width: 0;
+    min-height: 0;
+    overflow: hidden;
+    border: 1px solid color-mix(in srgb, var(--color-brand) 55%, transparent);
+    border-radius: clamp(1.25rem, 2.9vw, 3.125rem);
+}
+
+.mosaic-food img{
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card-one{
+    grid-column: 1;
+    grid-row: 1 / span 3;
+    width: calc(100% + 0.87vw);    
+    transform: translateX(-1.5vw);
+}
+
+.card-two{
+    grid-column: 1;
+    grid-row: 4 / span 3;
+    width: calc(100% + 0.87vw);   
+    transform: translateX(-1.5vw); 
+}
+
+.card-three{
+    grid-column: 2;
+    grid-row: 1 / span 6;
+    width: calc(100% + 0.87vw);
+    transform: translateX(-0.7vw);
+}
+
+.card-four{
+    grid-column: 3;
+    grid-row: 1 / span 2;
+    width: calc(100% + 0.4vw);
+}
+
+.card-five{
+    z-index: 1;
+    grid-column: 3;
+    grid-row: 3 / span 2;
+    width: calc(100% + 4vw);
+    clip-path: url('#mosaic-arrow-clip');
+    border-radius: 0;
+}
+.card-six{
+    grid-column: 3;
+    grid-row: 5 / span 2;
+    width: calc(100% + 0.4vw);
+}
+
+.card-seven{
+    grid-column: 4;
+    grid-row: 1 / span 6;
+    width: calc(100% + 0.5vw);
+    clip-path: url('#mosaic-notch-clip');
+    border-radius: 0;
+}
+
+.card-eight{
+    grid-column: 5;
+    grid-row: 1 / span 3;
+    width: calc(100% + 0.87vw);
+    transform: translateX(0.5vw);
+}
+
+.card-nine{
+    grid-column: 5;
+    grid-row: 4 / span 3;
+    width: calc(100% + 0.87vw);
+    transform: translateX(0.5vw);
+}
