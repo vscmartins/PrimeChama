@@ -27,6 +27,7 @@
     --font-size-h4: clamp(20px, 1.3vw, 22px);
     --font-size-h5: 20px;
     --font-size-body: 16px;
+    --font-size-body-large-menu: clamp(18px, 1.05vw, 20px);
     --font-size-body-large: clamp(16px, 1.05vw, 18px);
     --font-size-label: 14px;
     --font-size-caption: clamp(10px, 0.7vw, 12px);
