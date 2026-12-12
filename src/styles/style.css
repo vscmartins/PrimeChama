@@ -54,22 +54,27 @@
     letter-spacing: 0.05em;
     line-height: 1;
     white-space: nowrap;
-    transition: color 0.2s ease;       
+    transition: color 0.2s ease;
 }
 
-.items-navigationa a:hover, .items-navigation a[aria-current="page"]{
+.items-navigation a:hover, .items-navigation a[aria-current="page"]{
     color: var(--color-brand-action);
 }
 
-.items-navigationa a[aria-current="page"]::after{
+.items-navigation a::after{
     position: absolute;
-    bottom: 0.55rem;
-    left: 50%;
-    width: clamp(4rem,5.1vw,5.5rem);
-    height: 2px;
-    background-color: var(--color-brand);
+    right: 0;
+    bottom: -0.45rem;
+    left: 0;
+    height: 1px;
+    background-color: var(--color-brand-action);
     content: "";
-    transform: translateY(-50%);
+    transform: scaleX(0);
+    transition: transform 0.2s ease;
+}
+
+.items-navigation a:hover::after{
+    transform: scaleX(1);
 }
 
 .btnHeader{
