@@ -17,6 +17,7 @@
     --color-muted: #8A8F98;
     --color-brand-action: #DD9602;
     --color-text-light: #4F545D;
+    --color-footer: #3d393963;
 
     --font-title: "Playfair Display", serif;
     --font-body: "Poppins", sans-serif;
@@ -30,7 +31,7 @@
     --font-size-body-large-menu: clamp(18px, 1.05vw, 20px);
     --font-size-body-large: clamp(16px, 1.05vw, 18px);
     --font-size-label: 14px;
-    --font-size-caption: clamp(10px, 0.7vw, 12px);
+    --font-size-caption: clamp(12px, 0.7vw, 12px);
 
     
     /* Space-side - margem de seguranca */
