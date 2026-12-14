@@ -1,5 +1,5 @@
 <h1 align="center"> 
-  <img src="./src/assets/images/logo-dark.svg" alt="Logotipo PrimeChama" width="320">
+  <img src="./src/assets/images/logo.svg" alt="Logotipo PrimeChama" width="320">
 </h1>
 
 ## Descrição do entregável
